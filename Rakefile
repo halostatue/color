@@ -81,5 +81,6 @@ RDoc::Task.new do
   _1.rdoc_dir = "doc"
   _1.rdoc_files = hoe.spec.require_paths - ["Manifest.txt"] + hoe.spec.extra_rdoc_files
   _1.markup = "markdown"
+  _1.options << "--encoding=UTF-8"
 end
 task docs: :rerdoc

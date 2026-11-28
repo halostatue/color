@@ -18,8 +18,8 @@ lib/color/rgb/colors.rb
 lib/color/version.rb
 lib/color/xyz.rb
 lib/color/yiq.rb
+licences/MIT.txt
 licences/dco.txt
-licences/mit.txt
 test/fixtures/cielab.json
 test/minitest_helper.rb
 test/test_cielab.rb
