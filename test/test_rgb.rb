@@ -213,8 +213,8 @@ module TestColor
       # http://www.ece.rochester.edu/~gsharma/ciede2000/dataNprograms/CIEDE2000.xls
 
       # this will also test to_degrees and to_radians by association
-
-      test_data = JSON.parse(File.read("test/fixtures/cielab.json")).map.with_index { |e, i|
+      raw_data = File.read("test/fixtures/cielab.json", encoding: "UTF-8")
+      test_data = JSON.parse(raw_data).map.with_index { |e, i|
         {
           i: i,
           c1: Color::CIELAB.from_values(e["c1"]["L"].to_f, e["c1"]["a"].to_f, e["c1"]["b"].to_f),

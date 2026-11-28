@@ -90,7 +90,7 @@ class Color::HSL
   # Converts from \HSL to Color::RGB.
   #
   # As with all color conversions, this is an approximation. The code here is adapted from
-  # fvd and van Dam, originally found at [1] (implemented similarly at [2]). This
+  # Foley and van Dam, originally found at [1] (implemented similarly at [2]). This
   # simplifies the calculations with the following assumptions:
   #
   # - Luminance values <= 0 always translate to a black Color::RGB value.
@@ -170,6 +170,7 @@ class Color::HSL
 
   ##
   alias_method :lightness, :luminosity
+  alias_method :luminance, :luminosity
 
   ##
   def inspect = "HSL [%.2fdeg %.2f%% %.2f%%]" % [hue, saturation, luminosity] # :nodoc:

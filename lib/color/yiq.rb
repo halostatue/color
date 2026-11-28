@@ -5,7 +5,7 @@
 #
 # All values are clamped between 0 and 1 inclusive.
 #
-# More more details, see [YIQ][wikiyiq].
+# For more details, see [YIQ][wikiyiq].
 #
 # [wikiyiq]: https://en.wikipedia.org/wiki/YIQ
 #
