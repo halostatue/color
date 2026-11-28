@@ -518,7 +518,7 @@ class Color::RGB
   end
 
   ##
-  # Provides the luminosity difference between two rbg vals
+  # Provides the luminosity difference between two RGB values.
   def diff_luminosity(other) # :nodoc:
     l1 = (0.2126 * other.r**2.2) +
       (0.7152 * other.b**2.2) +

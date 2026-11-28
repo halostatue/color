@@ -10,7 +10,7 @@
 # The \XYZ color space ranges describe the mixture of wavelengths of light required to
 # stimulate cone cells in the human eye, as well as the luminance (brightness) required.
 # The `Y` component describes the luminance while the `X` and `Z` components describe two
-# axes of chromaticity. Definitionally, the minimum value for any \XYZ color component is
+# axes of chromaticity. By definition, the minimum value for any \XYZ color component is
 # 0.
 #
 # As \XYZ describes imaginary colors, the color gamut is usually expressed in relation to
@@ -80,7 +80,7 @@ class Color::XYZ
 
   ##
   # Creates a \XYZ color representation from native values. The `y` value must be between
-  # 0 and 1 and `x` and `z` must be fractional valiues greater than or equal to 0.
+  # 0 and 1 and `x` and `z` must be fractional values greater than or equal to 0.
   #
   # ```ruby
   # Color::XYZ.from_fraction(0.95047, 1.0, 1.0883)

@@ -168,11 +168,11 @@ class Color::CIELAB
   # results over \CIELAB ΔE* 1994.
   #
   # See [CIEDE2000][ciede2000] for precise details on the mathematical formulas. The
-  # implementation here is based on Sharma, Wu, and Dala in [CIEDE2000.xls][ciede2000xls],
-  # published as supplementary materials for their paper "The CIEDE2000 Color-Difference
-  # Formula: Implementation Notes, Supplementary Test Data, and Mathematical
-  # Observations,", G. Sharma, W. Wu, E. N. Dalal, Color Research and Application, vol.
-  # 30. No. 1, pp. 21-30, February 2005.
+  # implementation here is based on Sharma, Wu, and Dalal in
+  # [CIEDE2000.xls][ciede2000xls], published as supplementary materials for their paper
+  # "The CIEDE2000 Color-Difference Formula: Implementation Notes, Supplementary Test
+  # Data, and Mathematical Observations,", G. Sharma, W. Wu, E. N. Dalal, Color Research
+  # and Application, vol. 30. No. 1, pp. 21-30, February 2005.
   #
   # Do not override the `klch` parameter unless you _really_ know what you're doing.
   #

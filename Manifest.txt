@@ -1,3 +1,4 @@
+AI_POLICY.md
 CHANGELOG.md
 CODE_OF_CONDUCT.md
 CONTRIBUTING.md
@@ -18,11 +19,14 @@ lib/color/version.rb
 lib/color/xyz.rb
 lib/color/yiq.rb
 licences/dco.txt
+licences/mit.txt
 test/fixtures/cielab.json
 test/minitest_helper.rb
+test/test_cielab.rb
 test/test_cmyk.rb
 test/test_color.rb
 test/test_grayscale.rb
 test/test_hsl.rb
 test/test_rgb.rb
+test/test_xyz.rb
 test/test_yiq.rb

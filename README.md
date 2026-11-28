@@ -13,13 +13,14 @@
 ## Description
 
 Color is a Ruby library to provide RGB, CMYK, HSL, and other color space
-manipulation support to applications that require it. It provides optional named
-RGB colors that are commonly supported in HTML, SVG, and X11 applications.
+manipulation support to applications that require it. It provides optional
+named RGB colors that are commonly supported in HTML, SVG, and X11
+applications.
 
-The Color library performs purely mathematical manipulation of the colors based
-on color theory without reference to device color profiles (such as sRGB or
-Adobe RGB). For most purposes, when working with RGB and HSL color spaces, this
-won't matter. Absolute color spaces (like CIE LAB and CIE XYZ) cannot be
+The Color library performs purely mathematical manipulation of the colors
+based on color theory without reference to device color profiles (such as sRGB
+or Adobe RGB). For most purposes, when working with RGB and HSL color spaces,
+this won't matter. Absolute color spaces (like CIE LAB and CIE XYZ) cannot be
 reliably converted to relative color spaces (like RGB) without color profiles.
 When necessary for conversions, Color provides D65 and D50 reference white
 values in Color::XYZ.
@@ -28,14 +29,15 @@ Color 2.2 adds a minor feature where an RGB color created from values can
 silently inherit the `#name` of a predefined color if `color/rgb/colors` has
 already been loaded.
 
-It builds on the Color 2.0 major release, which dropped support for all versions
-of Ruby prior to 3.2 as well as removing or renaming a number of features. The
-main breaking changes are:
+It builds on the Color 2.0 major release, which dropped support for all
+versions of Ruby prior to 3.2 as well as removing or renaming a number of
+features. The main breaking changes are:
 
 - Color classes are immutable Data objects; they are no longer mutable.
 - RGB named colors are no longer loaded on gem startup, but must be required
-  explicitly (this is _not_ done via `autoload` because there are more than 100
-  named colors with spelling variations) with `require "color/rgb/colors"`.
+  explicitly (this is _not_ done via `autoload` because there are more than
+  100 named colors with spelling variations) with
+  `require "color/rgb/colors"`.
 - Color palettes have been removed.
 - `Color::CSS` and `Color::CSS#[]` have been removed.
 
@@ -43,8 +45,8 @@ main breaking changes are:
 
 Suppose you want to make a given RGB color a little lighter. Adjusting the RGB
 color curves will change the hue and saturation will also change. Instead, use
-the CIE LAB color space keeping the `color` components intact, altering only the
-lightness component:
+the CIE LAB color space keeping the `color` components intact, altering only
+the lightness component:
 
 ```ruby
 c = Color::RGB.from_values(r, g, b).to_lab
